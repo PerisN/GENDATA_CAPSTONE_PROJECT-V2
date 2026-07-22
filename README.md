@@ -37,59 +37,60 @@ The study systematically investigates how demographic factors such as gender and
 Main question - To what extent do gender, high school grade level and school environment (day vs boarding) influence levels of anxiety and depression among high school students in Kenya?
 
 Secondary research questions:-
-i.	What are the overall levels of anxiety (measured by GAD-7) and depression (measured by PHQ-8) among the surveyed secondary school students?
-ii.	Is there a statistically significant difference in anxiety and depression scores between male and female students?
-iii.	How do anxiety and depression scores compare between students attending day schools and those in boarding schools?
-iv.	How do anxiety and depression levels vary across grade levels (form 1 through form 4)?
-v.	Does the high-stakes pressure of preparing for the Kenya Certificate of Secondary Education (KCSE) make Form 4 students significantly more vulnerable to anxiety and depression compared to lower grades?
-vi.	How do gender, grade level, and school environment interact to predict anxiety and depression levels in students?
+> - What are the overall levels of anxiety (measured by GAD-7) and depression (measured by PHQ-8) among the surveyed secondary school students?
+> - Is there a statistically significant difference in anxiety and depression scores between male and female students?
+> - How do anxiety and depression scores compare between students attending day schools and those in boarding schools?
+> - How do anxiety and depression levels vary across grade levels (form 1 through form 4)?
+> - Does the high-stakes pressure of preparing for the Kenya Certificate of Secondary Education (KCSE) make Form 4 students significantly more vulnerable to anxiety and depression compared to lower grades?
+> - How do gender, grade level, and school environment interact to predict anxiety and depression levels in students?
 
 ---
 
 ## Users.
-1.	Public Health policymakers.
-2.	School administrators and guidance counselors
-3.	Mental Health advocates.
-4.	Academic researchers.
+> - Public Health policymakers.
+> - School administrators and guidance counselors
+> - Mental Health advocates.
+> - Academic researchers.
 
 ---
 
 ## Data Source.
 OSF (Open Science Framework) website on A Dataset on Adolescent Mental Health in Kenya by this publishers:- Rosine Baseke, Rachael Kilonzo, Maureen Ngesa, Purity Mwende, Tom Osborn, et al.
+---
 Link to page: https://osf.io/k3xtd 
 
 ---
 
 ## Meaning of columns in CSV file.
-•	PHQ_Total (Patient Health Questionnaires) – used to screen for depression.
-•	GAD_Total (Generalized Anxiety Disorder) - Anxiety Score.
-•	CATS_Total (Child and Adolescent Screen) - Trauma Score.
-•	SDQ_Total (Strength and Difficulty Questionnaires) - Behavioral Difficulty.
+> - PHQ_Total (Patient Health Questionnaires) – used to screen for depression.
+> - GAD_Total (Generalized Anxiety Disorder) - Anxiety Score.
+> - CATS_Total (Child and Adolescent Screen) - Trauma Score.
+> - SDQ_Total (Strength and Difficulty Questionnaires) - Behavioral Difficulty.
 
 ---
 
 ## Meaning of numbers under columns.
 The numbers are the raw response for each individual symptom. Measure scale:-
-0 = Not at all.
-1 = Several days.
-2 = More than half the days.
-3 = Nearly every day.
+> - 0 = Not at all.
+> - 1 = Several days.
+> - 2= More than half the days.
+> - 3 = Nearly every day.
 
 ---
 
 ## How to Measure Severity.
 Sumation of PHQ_1 to PHQ_8 (maximum score is 24 [8*3]) and GAD_1 to GAD_7 (maximum score is 21 [7*3]) and check on a scale where if total score is:-
 PHQ_Total (Depression):				  GAD_Total (Anxiety):
-0 – 4 = minimal/none					  0 – 4 = minimal/none
-5 – 9 = mild						        5 – 9 = mild
-10 – 14 = moderate					    10 – 14 = moderate
-15 – 19 = moderately severe		  15 – 21 = severe
-20 – 24 = severe
+> - 0 – 4 = minimal/none					  0 – 4 = minimal/none
+> - 5 – 9 = mild						        5 – 9 = mild
+> - 10 – 14 = moderate					    10 – 14 = moderate
+> - 15 – 19 = moderately severe		  15 – 21 = severe
+> - 20 – 24 = severe
 
 ---
 
 ## Tech Stack.
-•	Excel – using power query for cleaning data on the csv file.
-•	Tableau – to build interactive dashboards.
-•	Power point – for presentation slides.
+> - Excel – using power query for cleaning data on the csv file.
+> - Tableau – to build interactive dashboards.
+> - Power point – for presentation slides.
 
