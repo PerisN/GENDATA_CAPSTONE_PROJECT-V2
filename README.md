@@ -69,6 +69,10 @@ Link to page: https://osf.io/k3xtd
 
 ---
 
+## Explanation on Gender Column
+> - 1 = Male.
+> - 2 = Female
+
 ## Meaning of numbers under columns.
 The numbers are the raw response for each individual symptom. Measure scale:-
 > - 0 = Not at all.
