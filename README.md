@@ -80,12 +80,20 @@ The numbers are the raw response for each individual symptom. Measure scale:-
 
 ## How to Measure Severity.
 Sumation of PHQ_1 to PHQ_8 (maximum score is 24 [8*3]) and GAD_1 to GAD_7 (maximum score is 21 [7*3]) and check on a scale where if total score is:-
-PHQ_Total (Depression):				      GAD_Total (Anxiety):
-> - 0 – 4 = minimal/none					  > - 0 – 4 = minimal/none
-> - 5 – 9 = mild						        > - 5 – 9 = mild
-> - 10 – 14 = moderate					    > - 10 – 14 = moderate
-> - 15 – 19 = moderately severe		  > - 15 – 21 = severe
+---
+PHQ_Total (Depression):				      
+> - 0 – 4 = minimal/none					   
+> - 5 – 9 = mild						         
+> - 10 – 14 = moderate					    
+> - 15 – 19 = moderately severe		   
 > - 20 – 24 = severe
+---
+GAD_Total (Anxiety):
+> - 0 – 4 = minimal/none
+> - 5 – 9 = mild
+> - 10 – 14 = moderate
+> - 15 – 21 = severe
+
 
 ---
 
