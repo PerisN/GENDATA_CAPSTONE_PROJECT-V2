@@ -98,6 +98,7 @@ GAD_Total (Anxiety):
 > - 10 – 14 = moderate
 > - 15 – 21 = severe
 
+## NB: In mental health research using PHQ-8 and GAD-7, a score of 10 or higher is the standard clinical threshold for moderate-to-severe symptoms.
 
 ---
 
