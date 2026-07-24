@@ -55,7 +55,8 @@ Secondary research questions:-
 ---
 
 ## Data Source.
-OSF (Open Science Framework) website on A Dataset on Adolescent Mental Health in Kenya by this publishers:- Rosine Baseke, Rachael Kilonzo, Maureen Ngesa, Purity Mwende, Tom Osborn, et al.
+OSF (Open SCience Framework) website on A Dataset on Adolescent Mental Health in Kenya by this publishers:- Rosine Baseke, Rachael Kilonzo, Maureen Ngesa, Purity Mwende, Tom Osborn, et al.
+
 ---
 Link to page: https://osf.io/k3xtd 
 
